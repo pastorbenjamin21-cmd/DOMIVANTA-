@@ -1,0 +1,6 @@
+{
+  "name": "DOMIVANTA — Verified Real Estate & Investment Marketplace",
+  "description": "Verified property marketplace and fractional real estate investment platform across West Africa with documented due diligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
